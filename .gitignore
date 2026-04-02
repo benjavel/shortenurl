@@ -1,0 +1,39 @@
+# --- Go specific ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+# If you name your binary the same as the project root
+urlshortener
+
+# --- Dependency management ---
+vendor/
+
+# --- Testing & Coverage ---
+*.test
+*.out
+coverage.txt
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- IDEs and Editors ---
+# JetBrains (GoLand/IntelliJ)
+.idea/
+*.iwb
+*.iws
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# Common OS files
+.DS_Store
+Thumbs.db
