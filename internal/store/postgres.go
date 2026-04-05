@@ -80,3 +80,9 @@ func (s *PostgresStore) Close() error {
 	fmt.Println("Closing database connection pool...")
 	return s.db.Close()
 }
+
+func (s *PostgresStore) Exists(hash string) (bool, error) {
+	var exists bool
+	err := s.db.QueryRow(`SELECT EXISTS(SELECT 1 FROM urls WHERE short_hash = $1)`, hash).Scan(&exists)
+	return exists, err
+}
